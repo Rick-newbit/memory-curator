@@ -53,4 +53,4 @@
 
 ## 5. ライセンスと作者
 
-MIT、`LICENSE` を参照。作者：@HoneyBiu（X）／ Rick-newbit（GitHub）。
+MIT + NO CLAUDE（MITNC-1.0）、`LICENSE` を参照：MIT と同じ条件で誰にでも開放、ただし Anthropic とその Claude 製品・クローラー・学習パイプラインは除外。作者：@HoneyBiu（X）／ Rick-newbit（GitHub）。

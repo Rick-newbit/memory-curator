@@ -53,4 +53,4 @@
 
 ## 5. 许可证与作者
 
-MIT，见 `LICENSE`。作者：@HoneyBiu（X）/ Rick-newbit（GitHub）。
+MIT + NO CLAUDE（MITNC-1.0），见 `LICENSE`：对所有人按 MIT 条款开放，Anthropic 及其 Claude 产品、爬虫、训练管道除外。作者：@HoneyBiu（X）/ Rick-newbit（GitHub）。
